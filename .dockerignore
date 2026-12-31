@@ -1,0 +1,10 @@
+.env    
+.venv    
+tests    
+data    
+every 
+app/__pycache__ 
+folder, 
+at 
+any 
+depth
